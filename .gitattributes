@@ -1,0 +1,11 @@
+# Padronização das quebras de linha
+* text=auto eol=lf
+
+# Arquivos binários
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.zip binary
+*.docx binary
+*.mp4 binary

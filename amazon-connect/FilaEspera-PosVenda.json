@@ -1,0 +1,55 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "eb591cda-ef1a-411f-b370-b27164687b25",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": 40,
+      "y": 40
+    },
+    "ActionMetadata": {
+      "eb591cda-ef1a-411f-b370-b27164687b25": {
+        "position": {
+          "x": 159.2,
+          "y": 40
+        }
+      },
+      "bfdc6151-604f-4ac1-b50c-41bad462259c": {
+        "position": {
+          "x": 422.4,
+          "y": 67.2
+        }
+      }
+    },
+    "Annotations": [],
+    "name": "FilaEspera-PosVenda",
+    "description": "",
+    "type": "customerQueue",
+    "status": "PUBLISHED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Você está na fila de atendimento. Nossa equipe foi notificada e um atendente responderá assim que estiver disponível. Agradecemos por aguardar."
+      },
+      "Identifier": "eb591cda-ef1a-411f-b370-b27164687b25",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "bfdc6151-604f-4ac1-b50c-41bad462259c",
+        "Errors": [
+          {
+            "NextAction": "bfdc6151-604f-4ac1-b50c-41bad462259c",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "bfdc6151-604f-4ac1-b50c-41bad462259c",
+      "Type": "EndFlowExecution",
+      "Transitions": {}
+    }
+  ]
+}

@@ -1,0 +1,1810 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "Inicio do rastreamento de logs no cloudwatch",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": 41.6,
+      "y": 30.4
+    },
+    "ActionMetadata": {
+      "Ajuste da voz da IA-Br": {
+        "position": {
+          "x": 395.2,
+          "y": 12.8
+        },
+        "isFriendlyName": true,
+        "children": [
+          "Ajuste da voz da IA-Br-WYtpjnnbMb"
+        ],
+        "parameters": {
+          "TextToSpeechVoice": {
+            "languageCode": "pt-BR"
+          },
+          "TextToSpeechEngine": {
+            "voiceProvider": "connect:agentic"
+          }
+        },
+        "overrideConsoleVoice": true,
+        "fragments": {
+          "SetContactData": "Ajuste da voz da IA-Br-WYtpjnnbMb"
+        },
+        "overrideLanguageAttribute": true
+      },
+      "Ajuste da voz da IA-Br-WYtpjnnbMb": {
+        "position": {
+          "x": 395.2,
+          "y": 12.8
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "81d78af9-7641-4e7d-a683-52c8bbaa47cc": {
+        "position": {
+          "x": 2956,
+          "y": 387.2
+        }
+      },
+      "c6979dfc-98bd-4ede-b1a3-59fcebd097f8": {
+        "position": {
+          "x": 3254.4,
+          "y": 554.4
+        }
+      },
+      "b76c5af6-827a-4db3-a38e-4aaf19af4484": {
+        "position": {
+          "x": 2952.8,
+          "y": 591.2
+        }
+      },
+      "3717e4c6-ef25-40dd-9f94-a479e8806fca": {
+        "position": {
+          "x": 2692,
+          "y": 943.2
+        }
+      },
+      "fe1ccfb3-55c8-4100-b7dd-2e286290399e": {
+        "position": {
+          "x": 2730.4,
+          "y": 466.4
+        }
+      },
+      "097571b8-43c1-4d1e-9e8f-7bb748b2d4a9": {
+        "position": {
+          "x": 4738.4,
+          "y": -274.4
+        }
+      },
+      "676777ce-17fa-4508-8b06-389c6660677f": {
+        "position": {
+          "x": 4464.8,
+          "y": -92
+        }
+      },
+      "5bbaad78-4e62-4dd8-b203-63b406edc780": {
+        "position": {
+          "x": 1485.6,
+          "y": -962.4
+        }
+      },
+      "309d5547-67a1-4228-ad14-a0697e08be30": {
+        "position": {
+          "x": 3721.6,
+          "y": -702.4
+        }
+      },
+      "dde58507-f749-4d48-83f9-9d8109defe8c": {
+        "position": {
+          "x": 3729.6,
+          "y": -510.4
+        }
+      },
+      "c9c4b95c-d4a4-45e6-a2e7-177caa08836a": {
+        "position": {
+          "x": 4170.4,
+          "y": 100.8
+        }
+      },
+      "Inicio do rastreamento de logs no cloudwatch": {
+        "position": {
+          "x": 172.8,
+          "y": 29.6
+        },
+        "isFriendlyName": true
+      },
+      "4ff8f99e-9007-4a28-b03b-3d5a5eda7ebd": {
+        "position": {
+          "x": 393.6,
+          "y": 199.2
+        }
+      },
+      "6e1ab80f-a519-4a74-8575-f652d0b2c010": {
+        "position": {
+          "x": 4242.4,
+          "y": -321.6
+        }
+      },
+      "1cf36384-8737-40cd-85b2-773f1b12e921": {
+        "position": {
+          "x": 3904.8,
+          "y": -112.8
+        }
+      },
+      "f1bc2fa0-91ac-420d-b1e8-fd655fa46a2c": {
+        "position": {
+          "x": 3347.2,
+          "y": -377.6
+        },
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "Prod",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "PosVendaSuporte"
+            }
+          },
+          "LexTimeoutSeconds": {
+            "Text": {
+              "unit": 60
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "x-amz-lex:intent-name": false
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "PosVendaSuporte",
+        "lexV2BotAliasName": "Prod",
+        "conditionMetadata": [
+          {
+            "id": "3850965a-d17d-479f-a545-8bbe6d0df0f9",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ContinuarAtendimento"
+          }
+        ]
+      },
+      "f84ffe3a-27b5-43b6-a876-48b8b310d203": {
+        "position": {
+          "x": 1228,
+          "y": -1034.4
+        }
+      },
+      "882b0dc3-8700-45a1-9933-2f2231dd6f04": {
+        "position": {
+          "x": 1748.8,
+          "y": -1260.8
+        }
+      },
+      "Invoke AWS Lambda Function": {
+        "position": {
+          "x": 1239.2,
+          "y": -1343.2
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LambdaFunctionARN": {
+            "displayName": "post_venda_garantia"
+          },
+          "LambdaInvocationAttributes": {
+            "modelo": {
+              "useDynamic": true
+            },
+            "numero_serie": {
+              "useDynamic": true
+            },
+            "nota_fiscal": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "modelo": true,
+          "numero_serie": true,
+          "nota_fiscal": true
+        }
+      },
+      "c460e31d-8bb5-4da1-addd-4d005e17e6ac": {
+        "position": {
+          "x": 1490.4,
+          "y": -1398.4
+        },
+        "parameters": {
+          "Text": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "e0a242f5-cd8f-4886-9d31-a6d91a54f31c": {
+        "position": {
+          "x": 1524,
+          "y": 388
+        }
+      },
+      "209257a1-b6e7-4436-985d-251bdaa284bf": {
+        "position": {
+          "x": 1712.8,
+          "y": 1118.4
+        }
+      },
+      "7c1f3a27-198c-4b7a-a6e0-a36030ed810f": {
+        "position": {
+          "x": 3659.2,
+          "y": -307.2
+        },
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "effb2496-6ebf-4513-ba94-637cd78b3014",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "CONTINUAR"
+          },
+          {
+            "id": "1e341aa6-cd70-4beb-a505-4848fd6cd5b9",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "FINALIZAR"
+          }
+        ]
+      },
+      "set - dados troca-devolução": {
+        "position": {
+          "x": 928.8,
+          "y": -1649.6
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "Attributes": {
+            "tipo_solicitacao": {
+              "useDynamic": true
+            },
+            "nota_fiscal": {
+              "useDynamic": true
+            },
+            "produto": {
+              "useDynamic": true
+            },
+            "motivo": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "tipo_solicitacao",
+          "nota_fiscal",
+          "produto",
+          "motivo"
+        ]
+      },
+      "Atributo Relatar Defeito": {
+        "position": {
+          "x": 990.4,
+          "y": -1253.6
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "FlowAttributes": {
+            "numero_serie": {
+              "Value": {
+                "useDynamic": true
+              }
+            },
+            "nota_fiscal": {
+              "Value": {
+                "useDynamic": true
+              }
+            },
+            "modelo": {
+              "Value": {
+                "useDynamic": true
+              }
+            }
+          }
+        }
+      },
+      "8a34c437-4af4-457f-8f5d-16c61324949a": {
+        "position": {
+          "x": 1261.6,
+          "y": 330.4
+        }
+      },
+      "74635eb0-ff03-48d8-898b-08439634aa3c": {
+        "position": {
+          "x": 1167.2,
+          "y": 856.8
+        }
+      },
+      "e371ae4a-63f3-4a55-a5b7-6e9832b9187f": {
+        "position": {
+          "x": 925.6,
+          "y": 905.6
+        }
+      },
+      "gravar dados dynamo troca-devolução": {
+        "position": {
+          "x": 1174.4,
+          "y": -1735.2
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LambdaFunctionARN": {
+            "displayName": "post_venda_troca_devolucao"
+          },
+          "LambdaInvocationAttributes": {
+            "produto": {
+              "useDynamic": true
+            },
+            "motivo": {
+              "useDynamic": true
+            },
+            "nota_fiscal": {
+              "useDynamic": true
+            },
+            "tipo_solicitacao": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "produto": true,
+          "motivo": true,
+          "nota_fiscal": true,
+          "tipo_solicitacao": true
+        }
+      },
+      "Confirmacao - Protocolo Troca": {
+        "position": {
+          "x": 1684,
+          "y": -1885.6
+        },
+        "isFriendlyName": true
+      },
+      "Verificar Retorno Lambda": {
+        "position": {
+          "x": 1418.4,
+          "y": -1786.4
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "0a7298db-a580-4e62-b69d-402c92226b68",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ABERTA"
+          }
+        ]
+      },
+      "6df964cf-d010-4f5a-bc34-04870ad69558": {
+        "position": {
+          "x": 3032,
+          "y": -403.2
+        },
+        "parameters": {
+          "TimeLimitSeconds": {
+            "unit": 1
+          }
+        },
+        "timeoutUnit": {
+          "display": "Segundos",
+          "value": "second"
+        }
+      },
+      "Primeiro contato": {
+        "position": {
+          "x": 712,
+          "y": -72.8
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "Prod",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "PosVendaSuporte"
+            }
+          },
+          "LexTimeoutSeconds": {
+            "Text": {
+              "unit": 60
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "PosVendaSuporte",
+        "lexV2BotAliasName": "Prod",
+        "conditionMetadata": [
+          {
+            "id": "e77373d0-3764-496c-a2f3-acb46aee730a",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "SolicitarTrocaDevolucao"
+          },
+          {
+            "id": "e1b8610d-cff8-48b4-8cd3-c0c89c0d9371",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "RelatarDefeito"
+          },
+          {
+            "id": "8a1b6d64-3cd2-4350-b50e-b70a1b20da58",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "BuscarAssistenciaTecnica"
+          }
+        ]
+      },
+      "Verificando a resposta do endereço": {
+        "position": {
+          "x": 1573.6,
+          "y": -812
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "e3456d08-fbdc-4843-8930-ef9e7c9eda79",
+            "operator": {
+              "name": "Is greater than",
+              "value": "GreaterThan",
+              "shortDisplay": ">"
+            },
+            "value": "0"
+          }
+        ]
+      },
+      "Lamb.-Assitência": {
+        "position": {
+          "x": 1271.2,
+          "y": -769.6
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LambdaFunctionARN": {
+            "displayName": "post_venda_assistencia"
+          },
+          "LambdaInvocationAttributes": {
+            "valor": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "valor": true
+        }
+      },
+      "Aviso - Transferencia Atendente-copy-1": {
+        "position": {
+          "x": 1512.8,
+          "y": -219.2
+        },
+        "isFriendlyName": true
+      },
+      "Prompt-Assistência": {
+        "position": {
+          "x": 2106.4,
+          "y": -729.6
+        },
+        "isFriendlyName": true
+      },
+      "05ff58e0-27f5-48a9-82a5-56de407919a3": {
+        "position": {
+          "x": 1820.8,
+          "y": -166.4
+        }
+      },
+      "Erro": {
+        "position": {
+          "x": 1538.4,
+          "y": -19.2
+        },
+        "isFriendlyName": true
+      },
+      "Atributos-Assistência": {
+        "position": {
+          "x": 1018.4,
+          "y": -728.8
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "FlowAttributes": {
+            "valor": {
+              "Value": {
+                "useDynamic": true
+              }
+            }
+          }
+        }
+      },
+      "Dados Invalidos": {
+        "position": {
+          "x": 1319.2,
+          "y": -468.8
+        },
+        "isFriendlyName": true
+      },
+      "c46f0def-4d45-48ef-a967-47ec14428c9b": {
+        "position": {
+          "x": 1826.4,
+          "y": -450.4
+        }
+      },
+      "83fd2d33-b790-4540-b8a1-386df2dffa5c": {
+        "position": {
+          "x": 2069.6,
+          "y": -444.8
+        },
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "Prod",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "PosVendaSuporte"
+            }
+          },
+          "LexTimeoutSeconds": {
+            "Text": {
+              "unit": 60
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "PosVendaSuporte",
+        "lexV2BotAliasName": "Prod",
+        "conditionMetadata": [
+          {
+            "id": "3a5052a7-0938-4e87-b800-dfc3ffeeef7e",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "BuscarAssistenciaTecnica"
+          }
+        ]
+      },
+      "1788e05e-60b8-4e1c-aced-1870f702c36c": {
+        "position": {
+          "x": 2218.4,
+          "y": -1152
+        }
+      },
+      "f8e0afed-fbd9-48e7-a9fe-50dcf5d97d5f": {
+        "position": {
+          "x": 1438.4,
+          "y": 790.4
+        }
+      },
+      "9072cc36-f9b1-4a82-b96b-c1fb420d7f2d": {
+        "position": {
+          "x": 855.2,
+          "y": 1165.6
+        }
+      },
+      "Aviso - Transferencia Atendente": {
+        "position": {
+          "x": 2320,
+          "y": -1681.6
+        },
+        "isFriendlyName": true
+      },
+      "cdf6b755-1004-4f05-b023-a3ad2bcf64c8": {
+        "position": {
+          "x": 2135.2,
+          "y": 789.6
+        }
+      },
+      "e8b9b4ce-462e-4c20-9a62-faf769fb6f92": {
+        "position": {
+          "x": 1682.4,
+          "y": 722.4
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "Fila-PosVenda"
+          }
+        },
+        "queue": {
+          "text": "Fila-PosVenda"
+        }
+      },
+      "bbd11d51-ff40-40d1-bf1e-d975359ed1bf": {
+        "position": {
+          "x": 2365.6,
+          "y": 543.2
+        }
+      },
+      "3d320d32-8217-423a-9351-aa58a7870818": {
+        "position": {
+          "x": 2400.8,
+          "y": 1000
+        }
+      },
+      "7e31a082-7054-467b-8105-26f917282c44": {
+        "position": {
+          "x": 1906.4,
+          "y": 684
+        },
+        "parameters": {
+          "HoursOfOperationId": {
+            "displayName": "Funcionamento Pós-Vendas"
+          }
+        },
+        "Hours": {
+          "id": "arn:aws:connect:us-east-1:944634995451:instance/72d54bdc-3882-4d46-af31-94d0f3048212/operating-hours/dacd50f4-a022-4e68-88c6-99f63f1888a2",
+          "text": "Funcionamento Pós-Vendas"
+        }
+      },
+      "bb3b695e-41f7-448e-a9cc-bbf4cb9540e5": {
+        "position": {
+          "x": 2116.8,
+          "y": 597.6
+        },
+        "parameters": {
+          "EventHooks": {
+            "CustomerQueue": {
+              "displayName": "FilaEspera-PosVenda"
+            }
+          }
+        },
+        "contactFlow": {
+          "text": "FilaEspera-PosVenda",
+          "id": "arn:aws:connect:us-east-1:944634995451:instance/72d54bdc-3882-4d46-af31-94d0f3048212/contact-flow/a48109e4-2220-489b-a4a0-625a981be038:1"
+        },
+        "customerOrAgent": true
+      }
+    },
+    "Annotations": [],
+    "name": "Atendimento-Completo-Pós-venda-e-Suporte-de-Eletrodomésticos",
+    "description": "",
+    "type": "contactFlow",
+    "status": "PUBLISHED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "TextToSpeechVoice": "LARISSA",
+        "TextToSpeechEngine": "connect:agentic"
+      },
+      "Identifier": "Ajuste da voz da IA-Br",
+      "Type": "UpdateContactTextToSpeechVoice",
+      "Transitions": {
+        "NextAction": "Ajuste da voz da IA-Br-WYtpjnnbMb",
+        "Errors": [
+          {
+            "NextAction": "4ff8f99e-9007-4a28-b03b-3d5a5eda7ebd",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LanguageCode": "pt-BR"
+      },
+      "Identifier": "Ajuste da voz da IA-Br-WYtpjnnbMb",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "Primeiro contato",
+        "Errors": [
+          {
+            "NextAction": "4ff8f99e-9007-4a28-b03b-3d5a5eda7ebd",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "No momento, nossa equipe está com a capacidade máxima de atendimentos. Pedimos que tente novamente mais tarde."
+      },
+      "Identifier": "81d78af9-7641-4e7d-a683-52c8bbaa47cc",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "c6979dfc-98bd-4ede-b1a3-59fcebd097f8",
+        "Errors": [
+          {
+            "NextAction": "c6979dfc-98bd-4ede-b1a3-59fcebd097f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "c6979dfc-98bd-4ede-b1a3-59fcebd097f8",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Desculpe, não foi possível realizar sua transferência devido a uma dificuldade técnica. Por favor, tente novamente mais tarde."
+      },
+      "Identifier": "b76c5af6-827a-4db3-a38e-4aaf19af4484",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "c6979dfc-98bd-4ede-b1a3-59fcebd097f8",
+        "Errors": [
+          {
+            "NextAction": "c6979dfc-98bd-4ede-b1a3-59fcebd097f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "3717e4c6-ef25-40dd-9f94-a479e8806fca",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {},
+      "Identifier": "fe1ccfb3-55c8-4100-b7dd-2e286290399e",
+      "Type": "TransferContactToQueue",
+      "Transitions": {
+        "NextAction": "b76c5af6-827a-4db3-a38e-4aaf19af4484",
+        "Errors": [
+          {
+            "NextAction": "81d78af9-7641-4e7d-a683-52c8bbaa47cc",
+            "ErrorType": "QueueAtCapacity"
+          },
+          {
+            "NextAction": "b76c5af6-827a-4db3-a38e-4aaf19af4484",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "097571b8-43c1-4d1e-9e8f-7bb748b2d4a9",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não consegui identificar sua escolha após algumas tentativas. Vou encerrar este atendimento por enquanto. Quando precisar, estaremos à disposição."
+      },
+      "Identifier": "676777ce-17fa-4508-8b06-389c6660677f",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "097571b8-43c1-4d1e-9e8f-7bb748b2d4a9",
+        "Errors": [
+          {
+            "NextAction": "097571b8-43c1-4d1e-9e8f-7bb748b2d4a9",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "5bbaad78-4e62-4dd8-b203-63b406edc780",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não recebi sua resposta. Vou encerrar o atendimento por enquanto. Agradecemos pelo contato!"
+      },
+      "Identifier": "309d5547-67a1-4228-ad14-a0697e08be30",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "097571b8-43c1-4d1e-9e8f-7bb748b2d4a9",
+        "Errors": [
+          {
+            "NextAction": "097571b8-43c1-4d1e-9e8f-7bb748b2d4a9",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Desculpe, ocorreu uma dificuldade técnica ao processar sua resposta. Por favor, tente novamente mais tarde."
+      },
+      "Identifier": "dde58507-f749-4d48-83f9-9d8109defe8c",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "097571b8-43c1-4d1e-9e8f-7bb748b2d4a9",
+        "Errors": [
+          {
+            "NextAction": "097571b8-43c1-4d1e-9e8f-7bb748b2d4a9",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "3"
+      },
+      "Identifier": "c9c4b95c-d4a4-45e6-a2e7-177caa08836a",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "676777ce-17fa-4508-8b06-389c6660677f",
+        "Conditions": [
+          {
+            "NextAction": "f1bc2fa0-91ac-420d-b1e8-fd655fa46a2c",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "676777ce-17fa-4508-8b06-389c6660677f",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "097571b8-43c1-4d1e-9e8f-7bb748b2d4a9",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "Inicio do rastreamento de logs no cloudwatch",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "Ajuste da voz da IA-Br"
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "4ff8f99e-9007-4a28-b03b-3d5a5eda7ebd",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Agradecemos pelo contato! Foi um prazer ajudar você. Tenha um ótimo dia!"
+      },
+      "Identifier": "6e1ab80f-a519-4a74-8575-f652d0b2c010",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "097571b8-43c1-4d1e-9e8f-7bb748b2d4a9",
+        "Errors": [
+          {
+            "NextAction": "097571b8-43c1-4d1e-9e8f-7bb748b2d4a9",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não consegui identificar sua escolha. Por favor, responda se deseja continuar ou finalizar o atendimento."
+      },
+      "Identifier": "1cf36384-8737-40cd-85b2-773f1b12e921",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "c9c4b95c-d4a4-45e6-a2e7-177caa08836a",
+        "Errors": [
+          {
+            "NextAction": "c9c4b95c-d4a4-45e6-a2e7-177caa08836a",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Seu atendimento foi concluído. Deseja realizar outra solicitação ou finalizar o atendimento?",
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:us-east-1:944634995451:bot-alias/ITZAGRLIXD/6GMIUA65FY"
+        },
+        "LexSessionAttributes": {
+          "x-amz-lex:intent-name": "ContinuarAtendimento"
+        },
+        "LexTimeoutSeconds": {
+          "Text": "60"
+        }
+      },
+      "Identifier": "f1bc2fa0-91ac-420d-b1e8-fd655fa46a2c",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "dde58507-f749-4d48-83f9-9d8109defe8c",
+        "Conditions": [
+          {
+            "NextAction": "7c1f3a27-198c-4b7a-a6e0-a36030ed810f",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinuarAtendimento"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "309d5547-67a1-4228-ad14-a0697e08be30",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "1cf36384-8737-40cd-85b2-773f1b12e921",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "dde58507-f749-4d48-83f9-9d8109defe8c",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Desculpe estamos com uma instabilidade no sistema."
+      },
+      "Identifier": "f84ffe3a-27b5-43b6-a876-48b8b310d203",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "5bbaad78-4e62-4dd8-b203-63b406edc780",
+        "Errors": [
+          {
+            "NextAction": "5bbaad78-4e62-4dd8-b203-63b406edc780",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "3"
+      },
+      "Identifier": "882b0dc3-8700-45a1-9933-2f2231dd6f04",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "1788e05e-60b8-4e1c-aced-1870f702c36c",
+        "Conditions": [
+          {
+            "NextAction": "Atributo Relatar Defeito",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "1788e05e-60b8-4e1c-aced-1870f702c36c",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "1788e05e-60b8-4e1c-aced-1870f702c36c",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "arn:aws:lambda:us-east-1:944634995451:function:post_venda_garantia",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "modelo": "$.Lex.Slots.modelo",
+          "numero_serie": "$.Lex.Slots.numero_serie",
+          "nota_fiscal": "$.Lex.Slots.nota_fiscal"
+        },
+        "ResponseValidation": {
+          "ResponseType": "JSON"
+        }
+      },
+      "Identifier": "Invoke AWS Lambda Function",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "c460e31d-8bb5-4da1-addd-4d005e17e6ac",
+        "Errors": [
+          {
+            "NextAction": "882b0dc3-8700-45a1-9933-2f2231dd6f04",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "$.External.mensagem"
+      },
+      "Identifier": "c460e31d-8bb5-4da1-addd-4d005e17e6ac",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "6df964cf-d010-4f5a-bc34-04870ad69558",
+        "Errors": [
+          {
+            "NextAction": "882b0dc3-8700-45a1-9933-2f2231dd6f04",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "e0a242f5-cd8f-4886-9d31-a6d91a54f31c",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {},
+      "Identifier": "209257a1-b6e7-4436-985d-251bdaa284bf",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.Lex.Slots.decisao"
+      },
+      "Identifier": "7c1f3a27-198c-4b7a-a6e0-a36030ed810f",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "1cf36384-8737-40cd-85b2-773f1b12e921",
+        "Conditions": [
+          {
+            "NextAction": "Primeiro contato",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "CONTINUAR"
+              ]
+            }
+          },
+          {
+            "NextAction": "6e1ab80f-a519-4a74-8575-f652d0b2c010",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "FINALIZAR"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "1cf36384-8737-40cd-85b2-773f1b12e921",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "tipo_solicitacao": "$.Lex.Slots.tipo_solicitacao",
+          "nota_fiscal": "$.Lex.Slots.nota_fiscal",
+          "produto": "$.Lex.Slots.produto",
+          "motivo": "$.Lex.Slots.motivo"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "set - dados troca-devolução",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "gravar dados dynamo troca-devolução",
+        "Errors": [
+          {
+            "NextAction": "Aviso - Transferencia Atendente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowAttributes": {
+          "numero_serie": {
+            "Value": "$.Lex.Slots.numero_serie"
+          },
+          "nota_fiscal": {
+            "Value": "$.Lex.Slots.nota_fiscal"
+          },
+          "modelo": {
+            "Value": "$.Lex.Slots.modelo"
+          }
+        }
+      },
+      "Identifier": "Atributo Relatar Defeito",
+      "Type": "UpdateFlowAttributes",
+      "Transitions": {
+        "NextAction": "Invoke AWS Lambda Function",
+        "Errors": [
+          {
+            "NextAction": "f84ffe3a-27b5-43b6-a876-48b8b310d203",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não recebi sua resposta. Vou encerrar este atendimento por enquanto. Quando precisar, é só iniciar uma nova conversa."
+      },
+      "Identifier": "8a34c437-4af4-457f-8f5d-16c61324949a",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "e0a242f5-cd8f-4886-9d31-a6d91a54f31c",
+        "Errors": [
+          {
+            "NextAction": "e0a242f5-cd8f-4886-9d31-a6d91a54f31c",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Desculpe, não consegui entender sua solicitação. Você pode tentar novamente?"
+      },
+      "Identifier": "74635eb0-ff03-48d8-898b-08439634aa3c",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "e371ae4a-63f3-4a55-a5b7-6e9832b9187f",
+        "Errors": [
+          {
+            "NextAction": "209257a1-b6e7-4436-985d-251bdaa284bf",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "3"
+      },
+      "Identifier": "e371ae4a-63f3-4a55-a5b7-6e9832b9187f",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "f8e0afed-fbd9-48e7-a9fe-50dcf5d97d5f",
+        "Conditions": [
+          {
+            "NextAction": "Primeiro contato",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "f8e0afed-fbd9-48e7-a9fe-50dcf5d97d5f",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "209257a1-b6e7-4436-985d-251bdaa284bf",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "arn:aws:lambda:us-east-1:944634995451:function:post_venda_troca_devolucao",
+        "InvocationTimeLimitSeconds": "3",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "produto": "$.Lex.Slots.produto",
+          "motivo": "$.Lex.Slots.motivo",
+          "nota_fiscal": "$.Lex.Slots.nota_fiscal",
+          "tipo_solicitacao": "$.Lex.Slots.tipo_solicitacao"
+        },
+        "ResponseValidation": {
+          "ResponseType": "JSON"
+        }
+      },
+      "Identifier": "gravar dados dynamo troca-devolução",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "Verificar Retorno Lambda",
+        "Errors": [
+          {
+            "NextAction": "Aviso - Transferencia Atendente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Tudo certo! Sua solicitação foi registrada com sucesso. Anote o número do seu protocolo: $.External.protocolo."
+      },
+      "Identifier": "Confirmacao - Protocolo Troca",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "6df964cf-d010-4f5a-bc34-04870ad69558",
+        "Errors": [
+          {
+            "NextAction": "Aviso - Transferencia Atendente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.LambdaInvocation.ResultData.status"
+      },
+      "Identifier": "Verificar Retorno Lambda",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Aviso - Transferencia Atendente",
+        "Conditions": [
+          {
+            "NextAction": "Confirmacao - Protocolo Troca",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ABERTA"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Aviso - Transferencia Atendente",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "TimeLimitSeconds": "5"
+      },
+      "Identifier": "6df964cf-d010-4f5a-bc34-04870ad69558",
+      "Type": "Wait",
+      "Transitions": {
+        "NextAction": "f1bc2fa0-91ac-420d-b1e8-fd655fa46a2c",
+        "Conditions": [
+          {
+            "NextAction": "f1bc2fa0-91ac-420d-b1e8-fd655fa46a2c",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "WaitCompleted"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "f1bc2fa0-91ac-420d-b1e8-fd655fa46a2c",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Em que posso ajudar?\n\nDefeito no produto?\nTroca ou devolução?\nAssistência técnica?",
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:us-east-1:944634995451:bot-alias/ITZAGRLIXD/6GMIUA65FY"
+        },
+        "LexTimeoutSeconds": {
+          "Text": "120"
+        }
+      },
+      "Identifier": "Primeiro contato",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "9072cc36-f9b1-4a82-b96b-c1fb420d7f2d",
+        "Conditions": [
+          {
+            "NextAction": "set - dados troca-devolução",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "SolicitarTrocaDevolucao"
+              ]
+            }
+          },
+          {
+            "NextAction": "Atributo Relatar Defeito",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "RelatarDefeito"
+              ]
+            }
+          },
+          {
+            "NextAction": "Atributos-Assistência",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "BuscarAssistenciaTecnica"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "8a34c437-4af4-457f-8f5d-16c61324949a",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "74635eb0-ff03-48d8-898b-08439634aa3c",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "9072cc36-f9b1-4a82-b96b-c1fb420d7f2d",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.LambdaInvocation.ResultData.total_encontrado"
+      },
+      "Identifier": "Verificando a resposta do endereço",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Dados Invalidos",
+        "Conditions": [
+          {
+            "NextAction": "Prompt-Assistência",
+            "Condition": {
+              "Operator": "NumberGreaterThan",
+              "Operands": [
+                "0"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Dados Invalidos",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "arn:aws:lambda:us-east-1:944634995451:function:post_venda_assistencia",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "valor": "$.FlowAttributes.valor"
+        },
+        "ResponseValidation": {
+          "ResponseType": "JSON"
+        }
+      },
+      "Identifier": "Lamb.-Assitência",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "Verificando a resposta do endereço",
+        "Errors": [
+          {
+            "NextAction": "Aviso - Transferencia Atendente-copy-1",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não foi possível concluir sua solicitação de forma automática. Aguarde um instante, estamos transferindo você para um de nossos atendentes."
+      },
+      "Identifier": "Aviso - Transferencia Atendente-copy-1",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "05ff58e0-27f5-48a9-82a5-56de407919a3",
+        "Errors": [
+          {
+            "NextAction": "05ff58e0-27f5-48a9-82a5-56de407919a3",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "As três assistência mais próximas de você são: \n$.External.mensagem "
+      },
+      "Identifier": "Prompt-Assistência",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "6df964cf-d010-4f5a-bc34-04870ad69558",
+        "Errors": [
+          {
+            "NextAction": "Erro",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "05ff58e0-27f5-48a9-82a5-56de407919a3",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Desculpe, ocorreu uma falha no nosso atendimento. Pedimos desculpas pelo transtorno. Tente novamente mais tarde."
+      },
+      "Identifier": "Erro",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "05ff58e0-27f5-48a9-82a5-56de407919a3",
+        "Errors": [
+          {
+            "NextAction": "05ff58e0-27f5-48a9-82a5-56de407919a3",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowAttributes": {
+          "valor": {
+            "Value": "$.Lex.Slots.valor"
+          }
+        }
+      },
+      "Identifier": "Atributos-Assistência",
+      "Type": "UpdateFlowAttributes",
+      "Transitions": {
+        "NextAction": "Lamb.-Assitência",
+        "Errors": [
+          {
+            "NextAction": "Lamb.-Assitência",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Desculpe, não consegui identificar essa informação. Por favor, confira o dado e informe novamente."
+      },
+      "Identifier": "Dados Invalidos",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "c46f0def-4d45-48ef-a967-47ec14428c9b",
+        "Errors": [
+          {
+            "NextAction": "c46f0def-4d45-48ef-a967-47ec14428c9b",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "3"
+      },
+      "Identifier": "c46f0def-4d45-48ef-a967-47ec14428c9b",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "Aviso - Transferencia Atendente-copy-1",
+        "Conditions": [
+          {
+            "NextAction": "83fd2d33-b790-4540-b8a1-386df2dffa5c",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "Aviso - Transferencia Atendente-copy-1",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Erro",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LexInitializationData": {
+          "InitialMessage": "Quero encontrar uma assistência técnica"
+        },
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:us-east-1:944634995451:bot-alias/ITZAGRLIXD/6GMIUA65FY"
+        },
+        "LexTimeoutSeconds": {
+          "Text": "120"
+        }
+      },
+      "Identifier": "83fd2d33-b790-4540-b8a1-386df2dffa5c",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "Dados Invalidos",
+        "Conditions": [
+          {
+            "NextAction": "Atributos-Assistência",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "BuscarAssistenciaTecnica"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "05ff58e0-27f5-48a9-82a5-56de407919a3",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "Dados Invalidos",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "Dados Invalidos",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Desculpe, estamos com dificuldades técnicas para validar sua garantia no momento."
+      },
+      "Identifier": "1788e05e-60b8-4e1c-aced-1870f702c36c",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "e8b9b4ce-462e-4c20-9a62-faf769fb6f92",
+        "Errors": [
+          {
+            "NextAction": "e8b9b4ce-462e-4c20-9a62-faf769fb6f92",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não consegui identificar sua solicitação após algumas tentativas. Vou encaminhar você para um atendente que poderá ajudar."
+      },
+      "Identifier": "f8e0afed-fbd9-48e7-a9fe-50dcf5d97d5f",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "e8b9b4ce-462e-4c20-9a62-faf769fb6f92",
+        "Errors": [
+          {
+            "NextAction": "209257a1-b6e7-4436-985d-251bdaa284bf",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Desculpe, estamos enfrentando uma dificuldade técnica no momento."
+      },
+      "Identifier": "9072cc36-f9b1-4a82-b96b-c1fb420d7f2d",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "e8b9b4ce-462e-4c20-9a62-faf769fb6f92",
+        "Errors": [
+          {
+            "NextAction": "209257a1-b6e7-4436-985d-251bdaa284bf",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não foi possível concluir sua solicitação de forma automática. Aguarde um instante, estamos transferindo você para um de nossos atendentes."
+      },
+      "Identifier": "Aviso - Transferencia Atendente",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "e8b9b4ce-462e-4c20-9a62-faf769fb6f92",
+        "Errors": [
+          {
+            "NextAction": "e8b9b4ce-462e-4c20-9a62-faf769fb6f92",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Nosso atendimento funciona de segunda a sexta-feira, das 8h às 19h, no horário de Brasília. No momento, estamos fora desse horário. Você pode retornar durante nosso expediente para falar com um atendente."
+      },
+      "Identifier": "cdf6b755-1004-4f05-b023-a3ad2bcf64c8",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "3717e4c6-ef25-40dd-9f94-a479e8806fca",
+        "Errors": [
+          {
+            "NextAction": "3717e4c6-ef25-40dd-9f94-a479e8806fca",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "arn:aws:connect:us-east-1:944634995451:instance/72d54bdc-3882-4d46-af31-94d0f3048212/queue/10a2d4a2-70f0-4a11-9eff-79189fd9a2cc"
+      },
+      "Identifier": "e8b9b4ce-462e-4c20-9a62-faf769fb6f92",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "7e31a082-7054-467b-8105-26f917282c44",
+        "Errors": [
+          {
+            "NextAction": "3d320d32-8217-423a-9351-aa58a7870818",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Vou transferir você para um de nossos atendentes. Aguarde um momento, por favor."
+      },
+      "Identifier": "bbd11d51-ff40-40d1-bf1e-d975359ed1bf",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "fe1ccfb3-55c8-4100-b7dd-2e286290399e",
+        "Errors": [
+          {
+            "NextAction": "3d320d32-8217-423a-9351-aa58a7870818",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Desculpe, estamos enfrentando uma dificuldade técnica e não conseguimos continuar seu atendimento neste momento. Por favor, tente novamente mais tarde."
+      },
+      "Identifier": "3d320d32-8217-423a-9351-aa58a7870818",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "3717e4c6-ef25-40dd-9f94-a479e8806fca",
+        "Errors": [
+          {
+            "NextAction": "3717e4c6-ef25-40dd-9f94-a479e8806fca",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "HoursOfOperationId": "arn:aws:connect:us-east-1:944634995451:instance/72d54bdc-3882-4d46-af31-94d0f3048212/operating-hours/dacd50f4-a022-4e68-88c6-99f63f1888a2"
+      },
+      "Identifier": "7e31a082-7054-467b-8105-26f917282c44",
+      "Type": "CheckHoursOfOperation",
+      "Transitions": {
+        "NextAction": "3d320d32-8217-423a-9351-aa58a7870818",
+        "Conditions": [
+          {
+            "NextAction": "bb3b695e-41f7-448e-a9cc-bbf4cb9540e5",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "True"
+              ]
+            }
+          },
+          {
+            "NextAction": "cdf6b755-1004-4f05-b023-a3ad2bcf64c8",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "False"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "3d320d32-8217-423a-9351-aa58a7870818",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "EventHooks": {
+          "CustomerQueue": "arn:aws:connect:us-east-1:944634995451:instance/72d54bdc-3882-4d46-af31-94d0f3048212/contact-flow/a48109e4-2220-489b-a4a0-625a981be038:1"
+        }
+      },
+      "Identifier": "bb3b695e-41f7-448e-a9cc-bbf4cb9540e5",
+      "Type": "UpdateContactEventHooks",
+      "Transitions": {
+        "NextAction": "bbd11d51-ff40-40d1-bf1e-d975359ed1bf",
+        "Errors": [
+          {
+            "NextAction": "3d320d32-8217-423a-9351-aa58a7870818",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}

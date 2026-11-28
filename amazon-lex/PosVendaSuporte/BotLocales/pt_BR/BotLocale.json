@@ -1,0 +1,1 @@
+{"name":"Portuguese (Brazil)","identifier":"pt_BR","version":null,"description":null,"voiceSettings":null,"speechRecognitionSettings":{"speechModelPreference":"Advanced","keyTermBoosts":null,"endOfTurnSettings":{"confidenceThreshold":0.7,"silenceTimeoutInMilliseconds":640},"speechModelConfig":null},"nluConfidenceThreshold":0.7,"speechDetectionSensitivity":"Default"}

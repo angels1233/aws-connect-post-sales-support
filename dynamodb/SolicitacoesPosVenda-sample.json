@@ -1,0 +1,10 @@
+{
+ "protocolo": "PV-20261110-CD24F4",
+ "data_abertura": "2026-11-10T19:15:40.136435+00:00",
+ "motivo": "Produto chegou com avarias",
+ "nota_fiscal": "NF-2026-000123",
+ "numero_pedido": "PED-2026-00125",
+ "produto": "Máquina de lavar LAV-1200",
+ "status": "ABERTA",
+ "tipo_solicitacao": "TROCA"
+}
