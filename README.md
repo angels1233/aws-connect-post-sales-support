@@ -330,7 +330,7 @@ Projeto desenvolvido em equipe como parte de uma atividade prática de desenvolv
       <a href="https://github.com/angels1233"><img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
     </td>
      <td align="center" width="180">
-      <img src=" https://github.com/monicas27.png" width="100" alt="Mateus Moura"/>
+      <img src="https://github.com/monicas27.png" width="100" alt="Monica Silva"/>
       <br>
       <b>Monica Silva</b>
       <br><br>
