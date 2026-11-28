@@ -326,26 +326,16 @@ Projeto desenvolvido em equipe como parte de uma atividade prática de desenvolv
       <br>
       <b>Mateus Moura</b>
       <br><br>
-      <a href="https://www.linkedin.com/in/mateuseamoura/">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="25" alt="LinkedIn"/>
-      </a>
-      &nbsp;
-      <a href="https://github.com/angels1233">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="25" alt="GitHub"/>
-      </a>
+      <a href="https://www.linkedin.com/in/mateuseamoura/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+      <a href="https://github.com/angels1233"><img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
     </td>
-    <td align="center" width="180">
-      <img src="https://github.com/USUARIO_GITHUB.png" width="100" alt="Colaborador"/>
+     <td align="center" width="180">
+      <img src=" https://github.com/monicas27.png" width="100" alt="Mateus Moura"/>
       <br>
-      <b>Nome do colaborador</b>
+      <b>Monica Silva</b>
       <br><br>
-      <a href="URL_LINKEDIN">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="25" alt="LinkedIn"/>
-      </a>
-      &nbsp;
-      <a href="https://github.com/USUARIO_GITHUB">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="25" alt="GitHub"/>
-      </a>
+      <a href="www.linkedin.com/in/monicasilvadesouza"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+      <a href="https://github.com/monicas27"><img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
     </td>
   </tr>
 </table>
