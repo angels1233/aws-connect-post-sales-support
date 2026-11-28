@@ -319,10 +319,33 @@ Além da implementação técnica, o projeto proporcionou experiência na resolu
 
 Projeto desenvolvido em equipe como parte de uma atividade prática de desenvolvimento de soluções em nuvem AWS.
 
-# Mateus Moura
-linkedin: https://www.linkedin.com/in/mateuseamoura/
-GitHub: https://github.com/angels1233
-
-# Monica Silva
-linkedin: www.linkedin.com/in/monicasilvadesouza
-github: https://github.com/monicas27
+<table>
+  <tr>
+    <td align="center" width="180">
+      <img src="https://github.com/angels1233.png" width="100" alt="Mateus Moura"/>
+      <br>
+      <b>Mateus Moura</b>
+      <br><br>
+      <a href="https://www.linkedin.com/in/mateuseamoura/">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="25" alt="LinkedIn"/>
+      </a>
+      &nbsp;
+      <a href="https://github.com/angels1233">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="25" alt="GitHub"/>
+      </a>
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/USUARIO_GITHUB.png" width="100" alt="Colaborador"/>
+      <br>
+      <b>Nome do colaborador</b>
+      <br><br>
+      <a href="URL_LINKEDIN">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="25" alt="LinkedIn"/>
+      </a>
+      &nbsp;
+      <a href="https://github.com/USUARIO_GITHUB">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="25" alt="GitHub"/>
+      </a>
+    </td>
+  </tr>
+</table>
