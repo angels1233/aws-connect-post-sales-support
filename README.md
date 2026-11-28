@@ -319,6 +319,10 @@ Além da implementação técnica, o projeto proporcionou experiência na resolu
 
 Projeto desenvolvido em equipe como parte de uma atividade prática de desenvolvimento de soluções em nuvem AWS.
 
-Mateus Moura
+# Mateus Moura
 linkedin: https://www.linkedin.com/in/mateuseamoura/
 GitHub: https://github.com/angels1233
+
+# Monica Silva
+linkedin: www.linkedin.com/in/monicasilvadesouza
+github: https://github.com/monicas27
