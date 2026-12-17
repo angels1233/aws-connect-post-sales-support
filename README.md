@@ -337,5 +337,14 @@ Projeto desenvolvido em equipe como parte de uma atividade prática de desenvolv
       <a href="www.linkedin.com/in/monicasilvadesouza"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
       <a href="https://github.com/monicas27"><img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
     </td>
+    </td>
+     <td align="center" width="180">
+      <img src="https://github.com/Marcelino85.png" width="100" alt="Monica Silva"/>
+      <br>
+      <b>Marcelino Albuquerque</b>
+      <br><br>
+      <a href="https://www.linkedin.com/in/marcelino-albuquerque-developer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+      <a href="https://github.com/Marcelino85"><img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+    </td>
   </tr>
 </table>
